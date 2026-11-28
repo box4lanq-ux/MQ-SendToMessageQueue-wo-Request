@@ -1,1 +1,2 @@
-# MQ-SendToMessageQueue (wo Request)
+# Send To Message Queue (wo Request)
+proof of concept
